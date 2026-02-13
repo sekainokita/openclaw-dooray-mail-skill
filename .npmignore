@@ -1,0 +1,11 @@
+node_modules/
+src/
+*.log
+.DS_Store
+.dooray-config.json
+config.enc.json
+*.test.ts
+test/
+.vscode/
+.idea/
+tsconfig.json
